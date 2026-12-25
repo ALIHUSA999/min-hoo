@@ -1,0 +1,8 @@
+{
+  "appId": "com.minhoo.game",
+  "appName": "مين هو؟",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
